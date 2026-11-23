@@ -32,8 +32,10 @@ To complete this project, you will need to set up a virtual machine (VM) using V
 3. **Start the VM** 🚀:
    - Start the VM.
    - If your configuration is correct, the VM will boot, and you will see a simple prompt displaying an IP address.
-   
-	![VM SnowCrash](assets/snowcrash.PNG)
+
+	<p align="center">
+  		<img src="assets/snowcrash.png" alt="VM SnowCrash" width="800">
+	</p>
 
 ### Connecting to the VM via SSH 🔐
 
