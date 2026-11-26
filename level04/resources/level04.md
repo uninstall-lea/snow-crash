@@ -61,7 +61,7 @@ Once added to `template.m4`, we wait up to 30 seconds for the timer to trigger `
 ```bash
 $ su level05
 Password: ne2searoevaevoem4ov4ar8ap
-level04@snowcrash:~$
+level05@snowcrash:~$
 ```
 
 **Flag / Password :** `ne2searoevaevoem4ov4ar8ap`
